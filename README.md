@@ -94,3 +94,22 @@ certificate-blockchain/
 
 ## Important academic prototype limitations
 This is a classroom demonstration, not a production credential platform. The included textbook RSA implementation and 512-bit default key size are educational only and must not protect real credentials. Production systems should use a maintained cryptographic library, modern key sizes and secure key storage. The proof-of-work chain is a single-machine simulation, not a distributed multi-validator blockchain. The off-chain JSON file is local storage and is not a hardened database. QR codes contain a local verification URL; they work on the same machine/network where the app is reachable.
+
+## Public GitHub repository
+Repository: https://github.com/f2023376032-ux/UMT-Blockchain-Certificate-Verification
+
+The repository is public, so the instructor can view and download its contents
+without being added as a collaborator. Share the repository URL in the LMS and
+in the final project report.
+
+## Demonstration screenshots
+The `screenshots/` directory contains screenshots of the dashboard, certificate
+issuance and QR code, successful verification, tampering detection, revocation,
+blockchain explorer, PyCharm execution, and GitHub upload.
+
+## Test note
+The unit-test fixture uses a 512-bit educational RSA key so the complete
+SHA-256 integer fits within the RSA modulus used by this simplified textbook
+RSA demonstration. This does not make the implementation suitable for
+production security.
+
