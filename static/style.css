@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; }
+nav { background: #1e293b; padding: 14px 24px; display: flex; gap: 18px; flex-wrap: wrap; }
+nav a { color: #93c5fd; text-decoration: none; font-weight: 600; }
+nav a:hover { color: white; }
+main { max-width: 900px; margin: 32px auto; padding: 0 20px; }
+h1 { color: #f8fafc; font-size: 1.7rem; }
+.card, .stats div { background: #1e293b; padding: 22px; border-radius: 12px; }
+label { display: block; margin: 12px 0; color: #cbd5e1; }
+input, textarea { display: block; width: 100%; margin-top: 6px; padding: 11px; border-radius: 8px; border: 1px solid #475569; background: #0f172a; color: #e2e8f0; }
+button, .btn { display: inline-block; margin-top: 14px; padding: 10px 18px; border: 0; border-radius: 8px; background: #2563eb; color: white; font-weight: 700; cursor: pointer; text-decoration: none; }
+.btn.danger { background: #b91c1c; }
+.stats { display: flex; gap: 14px; flex-wrap: wrap; margin: 18px 0; }
+.stats div { min-width: 140px; text-align: center; }
+.stats b { display: block; font-size: 1.6rem; color: #60a5fa; }
+.stats span, .muted { color: #94a3b8; }
+.badge { display: inline-block; padding: 10px 22px; border-radius: 9px; font-weight: 800; font-size: 1.25rem; }
+.badge.VALID { background: #14532d; color: #4ade80; }
+.badge.REVOKED { background: #7f1d1d; color: #f87171; }
+.badge.TAMPERED { background: #78350f; color: #fbbf24; }
+.badge.INVALID, .badge.NOT\ FOUND { background: #7f1d1d; color: #fca5a5; }
+.checks { list-style: none; padding: 0; }
+.checks li { padding: 9px 12px; margin: 6px 0; border-radius: 8px; }
+.checks li.ok { background: #14532d66; color: #86efac; }
+.checks li.bad { background: #7f1d1d66; color: #fca5a5; }
+table { width: 100%; border-collapse: collapse; font-size: .86rem; overflow-wrap: anywhere; }
+th, td { padding: 10px; border-bottom: 1px solid #334155; text-align: left; }
+.hash { font-family: monospace; color: #94a3b8; }
+.qr { width: 220px; height: 220px; background: white; padding: 10px; border-radius: 12px; }
+.center { text-align: center; }
+.warn { color: #fbbf24; }
